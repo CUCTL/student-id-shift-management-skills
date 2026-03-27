@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shift Audit"
+  short_description: "Validate shift CSV files and summarize issues"
+  default_prompt: "Validate the shift CSV, detect overlaps and duplicates, summarize hours by student, and return a concise manager-facing report without changing files unless the user asks."

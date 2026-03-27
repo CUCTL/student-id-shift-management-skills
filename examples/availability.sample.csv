@@ -1,0 +1,6 @@
+student_name,day_of_week,available_start,available_end,start_date,end_date,timezone
+Student A,MON,08:00,12:00,2026-01-12,2026-05-01,America/New_York
+Student A,FRI,13:00,17:00,2026-01-12,2026-05-01,America/New_York
+Student B,TUE,12:00,17:00,2026-01-12,2026-05-01,America/New_York
+Student B,THU,13:00,17:00,2026-01-12,2026-05-01,America/New_York
+Student C,THU,10:00,14:00,2026-01-12,2026-05-01,America/New_York

@@ -1,0 +1,7 @@
+student_name,email,canvas_user_id,day_of_week,shift_start,shift_end,start_date,end_date,timezone
+Student A,student.a@example.edu,10001,MON,08:00,10:00,2026-01-12,2026-05-01,America/New_York
+Student A,student.a@example.edu,10001,WED,08:00,10:00,2026-01-12,2026-05-01,America/New_York
+Student B,student.b@example.edu,10002,TUE,13:00,17:00,2026-01-12,2026-05-01,America/New_York
+Student C,student.c@example.edu,10003,THU,11:00,13:00,2026-01-12,2026-05-01,America/New_York
+Student C,student.c@example.edu,10003,FRI,11:00,12:00,2026-01-12,2026-05-01,America/New_York
+Student A,student.a@example.edu,10001,FRI,15:00,17:15,2026-03-20,2026-03-20,America/New_York

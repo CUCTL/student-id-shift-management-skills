@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shift Change Processor"
+  short_description: "Apply manager-requested shift edits safely"
+  default_prompt: "Interpret the manager's requested schedule change, update the shift CSV with the smallest safe edit, then revalidate the result and summarize what changed."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shift Coverage Finder"
+  short_description: "Rank replacement options for uncovered shifts"
+  default_prompt: "Find the best replacement candidates for an uncovered shift, exclude conflicts and policy violations, then return ranked options with short reasons."

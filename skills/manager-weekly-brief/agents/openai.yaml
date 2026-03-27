@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manager Weekly Brief"
+  short_description: "Create a weekly staffing summary for managers"
+  default_prompt: "Summarize the requested schedule window for management, including hours by student, exceptions, coverage risks, and the smallest set of action items."

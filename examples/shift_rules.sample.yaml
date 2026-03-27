@@ -1,0 +1,26 @@
+max_daily_hours: 5
+max_weekly_hours: 12
+covered_windows:
+  - day_of_week: MON
+    start: "08:00"
+    end: "17:00"
+  - day_of_week: TUE
+    start: "08:00"
+    end: "17:00"
+  - day_of_week: WED
+    start: "08:00"
+    end: "17:00"
+  - day_of_week: THU
+    start: "08:00"
+    end: "17:00"
+  - day_of_week: FRI
+    start: "08:00"
+    end: "17:00"
+forbid_overlaps: true
+forbid_duplicate_rows: true
+allowed_days:
+  - MON
+  - TUE
+  - WED
+  - THU
+  - FRI

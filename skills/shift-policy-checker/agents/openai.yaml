@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shift Policy Checker"
+  short_description: "Check shift schedules against staffing rules"
+  default_prompt: "Evaluate the shift CSV against the provided schedule rules, report policy violations clearly, and suggest the smallest reasonable fixes without editing files unless asked."
